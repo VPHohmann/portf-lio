@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Vane Portfolio</title>
+    </head>
+<body>
+    <header>
+        <span class="logotipo">VPH</span>
+        <nav>
+            <ul class="nav-links"> <!-- Links da barra de navageção -->
+
+<!-- O item "Projetos" descartado -->
+
+<!-- 
+<li><a href="#" class="abrir-modal" data-modal="modalProjetos">Projetos</a></li>
+                <dialog id="modalProjetos">
+                    <h2>Meus Projetos</h2>
+                    <p>Além desse portfolio, desenvolvi outros projetos em diferentes tecnologias.</p>
+                    <button class="fechar-modal">Fechar</button>
+                </dialog> 
+-->
+
+<!-- O item "Tecnologias" -->
+
+            <li><a href="#" class="abrir-modal" data-modal="modalTecnologias">Tecnologias</a></li>
+                <dialog id="modalTecnologias">
+                    <h2>Tecnologias</h2>
+                    <p>Tecnologias que domino: HTML, CSS, JavaScript, Blender 3D, etc.</p>
+                    <button class="fechar-modal">Fechar</button>
+                </dialog>
+
+<!-- O item "GitHub" -->
+
+            <li><a href="https://github.com/VPHohmann" target="_blank">GitHub</a></li>
+
+<!-- O item "Processos" -->
+
+            <li><a href="#" class="abrir-modal" data-modal="modalProcessos">Processos</a></li>
+                <dialog id="modalProcessos">
+                    <h2>Processos</h2>
+                    <p>Processos de desenvolvimento que utilizo: Design Thinking, Scrum, etc.</p>
+                    <button class="fechar-modal">Fechar</button>
+                </dialog>
+
+<!-- O item "Baixar CV" -->
+
+                <li><a href="#home">Baixar CV</a></li>
+
+                </ul>
+</nav>
+
+<a href="#"><button class="abrir-modal" data-modal="modalContato">Contato</button></a>
+
+<!-- Modal de Contato -->
+<dialog id="modalContato" class="modal-contato">
+    <div class="modal-content">
+        <h2>📱 Contatos</h2>
+        
+        <div class="contato-item">
+            <span>📧 E-mail:</span>
+            <div class="contato-acoes" style="flex-wrap: wrap;">
+            <a href="mailto:vanessaplombon@gmail.com" class="contato-link" id="emailLink">vanessaplombon@gmail.com</a>
+        <button class="btn-copiar" data-copiar="vanessaplombon@gmail.com" id="copyEmailBtn">
+            📋 Copiar
+        </button>
+    </div>
+    <small style="display: block; margin-top: 5px; color: #666;">
+        Se o link não abrir, use o botão "Copiar"
+    </small>
+</div>
+
+        <div class="contato-item">
+            <span>💬 Telefone/WhatsApp:</span>
+            <div class="contato-acoes">
+                <a href="https://wa.me/5541985231082" target="_blank" class="contato-link">(41) 98523-1082</a>
+                <button class="btn-copiar" data-copiar="4198523-1082">📋 Copiar</button>
+            </div>
+        </div>
+
+        <button class="fechar-modal">Fechar</button>
+    </div>
+</dialog>
+</header>
+
+<!-- SEÇÃO DE PROJETOS -->
+<section class="projetos-section">
+    <h2 class="projetos-titulo">📁 Projetos</h2>
+    
+    <div class="projetos-container">
+        
+        <!-- Card Projeto 1 -->
+        <a href="#" class="projeto-card" target="_blank">
+            <div class="card-overlay"></div>
+            <div class="card-conteudo">
+                <h3>Nome blá blá bla</h3>
+                <p>descrição e blá blá blá</p>
+                <span class="ver-mais">Ver projeto →</span>
+            </div>
+        </a>
+
+        <!-- Card Projeto 2 -->
+        <a href="#" class="projeto-card" target="_blank">
+            <div class="card-overlay"></div>
+            <div class="card-conteudo">
+                <h3>Nome blá blá bla</h3>
+                <p>descrição e blá blá blá</p>
+                <span class="ver-mais">Ver projeto →</span>
+            </div>
+        </a>
+
+        <!-- Card Projeto 3 -->
+        <a href="#" class="projeto-card" target="_blank">
+            <div class="card-overlay"></div>
+            <div class="card-conteudo">
+                <h3>Nome blá blá bla</h3>
+                <p>descrição e blá blá blá</p>
+                <span class="ver-mais">Ver projeto →</span>
+            </div>
+        </a>
+
+        <!-- Card Projeto 4 -->
+        <a href="#" class="projeto-card" target="_blank">
+            <div class="card-overlay"></div>
+            <div class="card-conteudo">
+                <h3>Nome blá blá bla</h3>
+                <p>descrição e blá blá blá</p>
+                <span class="ver-mais">Ver projeto →</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    <div class="footer-conteudo">
+        <p>© 2025 Vane Portfolio - Todos os direitos reservados</p>
+        <p>Desenvolvido com 💙 por Vanessa</p>
+        <p>
+            <a href="#">LinkedIn</a> | 
+            <a href="https://github.com/VPHohmann">GitHub</a> | 
+            <a href="#">Email</a>
+        </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
